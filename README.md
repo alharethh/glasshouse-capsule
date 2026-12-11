@@ -2,7 +2,12 @@
 
 A home screen for LG TVs, for [Glasshouse](https://github.com/rorygallagher2024/glasshouse).
 
-![Capsule: a capsule, half solid with the clock on it, half glass with the Netflix logo in red mist, over a row of app logos](preview.jpg)
+![Capsule in motion: moving along YouTube, Plex, Stremio and Spotify, then opening Spotify](docs/tour.webp)
+
+| | | |
+|---|---|---|
+| ![Capsule on YouTube](docs/still-1.jpg) | ![Capsule on Spotify](docs/still-2.jpg) | ![Capsule opening Spotify](docs/still-3.jpg) |
+| On YouTube | On Spotify | Opening Spotify |
 
 A capsule, half solid with the clock on it, half glass, with the app you're on floating in a cloud of its colour. Open an app and the capsule splits apart around its logo.
 
